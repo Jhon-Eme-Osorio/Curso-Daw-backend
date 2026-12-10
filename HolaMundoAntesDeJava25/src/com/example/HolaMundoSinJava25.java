@@ -1,10 +1,6 @@
-package com.example;
-
-public class HolaMundoSinJava25 {
+/*en java 25 y versiones posteriores, el metodo main no necesita de una clase*/
+ 
+void main() {
 	
-	void main() {
-		IO.println("Hola Mundo");
-	}
-
-
+	IO.println("Hola mundo desde java 25");
 }
