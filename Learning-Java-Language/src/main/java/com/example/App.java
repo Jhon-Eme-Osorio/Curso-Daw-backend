@@ -1,3 +1,6 @@
+import com.example2.Coche;
+import com.example2.Modelo;
+
 void main() {
 	
 	/**
@@ -55,6 +58,55 @@ void main() {
 		
 		IO.println("el contendio no es el mismo");
 	}
+	
+	/* Los modificadores de acceso
+	 * 
+	 * public
+	 * private
+	 * protected
+	 * package private (privado del paquete)
+	 * */
+	
+	Coche coche1 = new Coche();
+	
+	//Asiganrle un nombre al propietario del coche
+	
+	/*el modificador de acceso privado (private) implica que el elemento
+	 * (variable miembro o metodo de la clase) solamente puede ser accedido dentro de la propia
+	 * clase, fuera de la clase ni tan siquiera por una instanccia de la misma clase*/
+	
+	/*importante una clase bien diseñada es aquella que tiene todas sus propiedades con
+	 * modificador de acceso private y que solamente se relaciona con el mundo exteriro 
+	 * a traves de metodos publicos, denominados getter and setter
+	 * que acceden a dichas propiedades privadas
+	 *  */
+	
+	coche1.setMarca("Toyota");
+	
+	/*Para establecer el propietario del coche 
+	 * variante #1
+	 * creando la instancia del obejto Persona previamente y pasandolo como parametro
+	 * al metodo publicos setPropietario
+	 * 
+	 * */
+	
+	Persona propietarioCoche1 = new Persona();
+	
+	propietarioCoche1.nombre = "Eliso";
+	
+	coche1.setPropietario(propietarioCoche1);
+	
+	//definir el modelo de coche
+	
+	coche1.setModelo(Modelo.Clio);
+	
+	IO.println("Datos del propietario" + coche1);
+	 
+	 /*
+	 * Variante #2
+	 * pasar directamente el objeto Persona al metodo publico setPropietario
+	 * sin crear la instancia del objeto previamente*/
+	
 
 }	
 	
