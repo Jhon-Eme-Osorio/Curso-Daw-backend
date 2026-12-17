@@ -1,5 +1,7 @@
 package com.example;
 
+import java.util.Objects;
+
 public class Persona {
 	
 	private String nombre;
@@ -10,6 +12,23 @@ public class Persona {
 
 	public void setNombre(String nombre) {
 		this.nombre = nombre;
+	}
+
+	@Override
+	public int hashCode() {
+		return Objects.hash(nombre);
+	}
+
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Persona other = (Persona) obj;
+		return Objects.equals(nombre, other.nombre);
 	}
 	
 	
