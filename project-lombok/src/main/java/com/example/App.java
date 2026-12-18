@@ -2,13 +2,16 @@ import java.time.LocalDate;
 import java.time.Month;
 
 void main(){
-	Persona persona1 = new Persona();
-	Persona persona2 = new Persona(
-									"belen", 
-									"Peñas", 
-									Genero.Mujer, 
-								   LocalDate.of(1995, Month.FEBRUARY, 11), 
-								   1.64);
+	
+	Persona persona1 = Persona.builder()
+			.nombre("belen")
+			.fechaNacimiento(LocalDate.of(1991, Month.FEBRUARY, 11))
+			.build();
+	
+	var persona2 = Persona.builder()
+			.nombre("vivian")
+			.genero(Genero.Mujer)
+			.build();
 	
 	
 }
