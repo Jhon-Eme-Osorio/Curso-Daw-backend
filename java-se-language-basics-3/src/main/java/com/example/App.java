@@ -1,77 +1,39 @@
 void main() {
-	/*Los tipos de datos y operadores*/
 	
-	byte a = 20;
-	short b = 20;
-	
-	/*
-	 * la expresion sihuiente causa un erro porque los operandos se convierte al tipo int
-	 * y no se puede almacenar un int en un short, finalmente
-	 * como se solucions ?
-	 * pues haciendo un type casting, que en castellano en las empresas se dice simplemente
-	 * un casteo (forzar a convertir a un tipo de datos concreto)*/
-	short resultado = (short) (a + b);
-	
-	/*Las sentencias de asignacion compuestas  (compound staments)*/
-	
-	int x = 4;
-	
-	x += 6; //x = x + 6
-	
-	IO.println("El resultado de la operacion es: " + x);
-	
-	/* la sentencia x = x + 6, no lo vas encontrar en el codigo de java
-	 * en ningun lugar, pues aunque es perfectamente valido, utilizar
-	 * una sentencia de asignacion compuesta es lo sugerido, no por
-	 * que sea mas compacta solamente si no por la conversion de tipo 
-	 * implicita que hace que evita el casteo*/
-	
-	short xx = 40;
-	long yy = 20L;
-	
-	//xx = xx + yy;
-	
-	xx += yy;
-	
-	/*operador de autoincremento y auto decremento*/
-	
-	/*
-	 * para su explicacion utilizaremos una herramienta que se llama JSHELL, que
-	 * antes no existia en java, que en python ha existido simepre, y que esta
-	 * disponible desde hace algunas versiondes de java
-	 */
-	
-	/*Para que sirve jshell
+	/*el tipo string es inmutable
 	 * 
-	 * permite evaluar expresiones complejas sin tener que crear metodos main ni clases*/
+	 * inmutable quiere decir una ves contruido no se puede modificar,
+	 * como el tipo record, por ejemplo.
+	 * 
+	 * en la mayoria de ocaciones usar un tipo string es correcto pero
+	 * si vamos a realizar algun tipo de operacion de concatenacion de cadenas
+	 * de caracteres, utilizar un tipo string daria como resultado la generacion 
+	 * de una gran cantidad de variables temporales que te podria consumir
+	 * mucha memoria en cuyo caso, en lugar de utilizar un tipo string se debe 
+	 * utilizar un stringBuilder que si es mutable y no genera variable temporales
+	 * que agotarian la memoria del equipo*/
 	
-	/*cuando es operador de auto incremento ++ o auto decremento --
-	 * esta solo en una expresion da exactamente igual que vaya delante o
-	 * detras No asi cuando esta en una expresion conjuntamente con otros operadores*/
-
-	int z = 1;
+	//utilizar el tipo StringBuilder
 	
-	++z;
-	z++;
+	StringBuffer s = new StringBuffer("Victor");
 	
-	/*en una expresion si importa donde se ubique el operador de auto incremento o auto dremento
-	 * */
+	s.append("Rafael");
+	s.append("Machado");
 	
-	int j = 3 + ++z;
+	IO.println(s.toString());
 	
-	j = 3 + z++;
+	/*Para entender el ejemplo del uso de stringBuilder para
+	 * concactenar vamos a utilizar una sentencia que explicaremos
+	 * en profundidad en breve que es la sentencia de control de flujo
+	 * for que se utiliza para ejecutar un conjunto de sentecnias
+	 * que se conoce a priori la cantidad de veces que se va ejecutat en el grupo
+	 * de sentencias*/
+	
+	/*a modo de ejemplo para entender la sentencia for vamos a pedir por consola 
+	 * que se suministre una palabra y dicha palabra ka vamos a ir concatenando
+	 * en una variable de tipo string hasta que se llegue al valor 10 o la palabra
+	 * recibida sea exit*/
+	
+	
+	
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
