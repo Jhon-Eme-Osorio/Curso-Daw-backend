@@ -1,9 +1,10 @@
 static void imprimeInfo(Object obj) {
-	if(obj instanceof Empleado) {
-		Empleado emp = (Empleado) obj;
+	//con pattern Matching
+	if(obj instanceof Empleado emp) {
+		//Empleado emp = (Empleado) obj;
 		IO.println(emp);
-	}else if (obj instanceof Estudiante) {
-		Estudiante est = (Estudiante) obj;
+	}else if (obj instanceof Estudiante est) {
+		//Estudiante est = (Estudiante) obj;
 		IO.println(est);
 		
 	}else {
